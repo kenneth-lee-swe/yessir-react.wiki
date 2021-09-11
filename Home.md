@@ -4,7 +4,7 @@ This project will be based off of [Yelp](http://www.yelp.com).
 
 Yessir is a [Yelp](http://www.yelp.com) clone, where you can find all the restaurants and cafes near you. 
 
-## [API Documentation] (https://github.com/kennethmanhonglee/yessir-react/wiki/API-Documentation)
+## [API Documentation](https://github.com/kennethmanhonglee/yessir-react/wiki/API-Documentation)
 API Documentations
 
 ## [Feature List](https://github.com/kennethmanhonglee/yessir-react/wiki/Feature-List)
