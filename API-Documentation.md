@@ -18,3 +18,11 @@ This web app uses these following API routes along with React to provide a singl
   * `PUT /api/businesses/:businessId` - Edit business information
   * `DELETE /api/businesses/:businessId` - Delete business
 
+## Reviews
+* Logged in users can create, edit, and delete their reviews. 
+* All users can view reviews related to a business.
+  * `GET /api/businesses/:businessId/reviews` - Get all reviews belonging to a business
+  * `POST /api/businesses/:businessId/reviews` - Post a review to a business
+  * `PUT /api/reviews/:reviewId` - Edit a review
+  * `DELETE /api/reviews/:reviewId` - Delete a review
+
