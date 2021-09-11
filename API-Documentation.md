@@ -10,3 +10,11 @@ This web app uses these following API routes along with React to provide a singl
   * `POST /api/session` - Log in User
   * `DELETE /api/session` - Log out User
   * `GET /api/session` - Check if user is logged in
+
+## Business page
+* Logged in users can create, edit, and delete their business.
+  * `POST /api/businesses` - Create a business
+  * `GET /api/businesses/:businessId` - Get business information
+  * `PUT /api/businesses/:businessId` - Edit business information
+  * `DELETE /api/businesses/:businessId` - Delete business
+
