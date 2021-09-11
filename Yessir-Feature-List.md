@@ -11,6 +11,18 @@
 * Logged in users can create/edit/delete their own business pages.
 
 ## 3. Reviews
+* All users can view reviews. 
 * Logged in users can leave reviews, and edit/delete their own reviews. 
+  * Reviews consist of star ratings and a comment.
 
+## 4. Search/filters
+* All users can search for businesses.
+* All users can filter searches by their city or zip code. 
+
+## Bonus Features
+* Google Maps
+* AWS Upload
+* Mark reviews funny, cool, useful, etc
+* Profile
+* Friends
  
